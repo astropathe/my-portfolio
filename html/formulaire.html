@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formualaire</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header id="container">
+            <a href="../index.html"><button class="ascii" ><p><pre>
+                
+██████╗  ██████╗ ██████╗ ████████╗███████╗ ██████╗ ██╗     ██╗ ██████╗ 
+██╔══██╗██╔═══██╗██╔══██╗╚══██╔══╝██╔════╝██╔═══██╗██║     ██║██╔═══██╗
+██████╔╝██║   ██║██████╔╝   ██║   █████╗  ██║   ██║██║     ██║██║   ██║
+██╔═══╝ ██║   ██║██╔══██╗   ██║   ██╔══╝  ██║   ██║██║     ██║██║   ██║
+██║     ╚██████╔╝██║  ██║   ██║   ██║     ╚██████╔╝███████╗██║╚██████╔╝
+╚═╝      ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝      ╚═════╝ ╚══════╝╚═╝ ╚═════╝ 
+                                                                       </pre></p></button></a>  
+        </header>
+
+        <nav>
+            <a href="../index.html">Accueil</a> |
+            <a href="../html/formation.html">Formation</a> |
+            <a href="../html/experiences.html">Expériences</a> |
+            <a href="../html/technos.html">Technologies</a> |
+            <a href="../html/projets.html">Projets</a> |
+            <a href="../html/interets.html">Intérets</a> |
+            <a href="../html/formulaire.html">Formulaire</a>
+            <hr>
+        </nav>
+
+        <main>
+            <form action="/action.php" method="post">
+
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+                
+
+                <label for="fname">Nom:</label><br>
+                <input required type="text" id="fname" name="fname" autofocus placeholder="Nom"><br><br>
+                
+                <label for="lname">Prénom:</label><br>
+                <input required type="text" id="lname" name="lname" placeholder="Prénom"><br><br>
+
+                <label for="sexe">Sexe:</label><br>
+                <select id="sexe" name="sexe">
+                    <option value="homme">Homme</option>
+                    <option value="femme">Femme</option>
+                    <option value="autre">Autre</option>
+                </select> <br><br>
+
+                <label for="DOB">Date de naissance:</label><br>
+                <input required type="date" id="DOB" name="DOB"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input required type="email" id="email" name="email" placeholder="nomprenom@exemple.com"><br><br>
+                </fieldset><br>
+
+                <fieldset>
+                    <legend>Mieux vous connaitre</legend>
+
+                <label for="niveau">Niveau en HTML</label>
+                <input required type="number" id="niveau" name="niveau" min="0" max="5"><br><br>
+
+                <label for="cours">Cours préféré:</label><br>
+                <select id="cours" name="cours">
+                    <option value="maths">Maths</option>
+                    <option value="anglais">Anglais</option>
+                    <option value="programmation">Programmation</option>
+                </select><br><br>
+
+                <label for="departement">Département d'origine:</label><br>
+                <select name="departement" id="departement">
+                    <option value="ardeche">Ardèche</option>
+                    <option value="drome">Drôme</option>
+                    <option value="loire">Loire</option>
+                    <option value="autre">Autre</option>
+                </select><br><br>
+
+                <label for="transport">Je viens en cours:</label><br>
+                <select name="transport" id="transport">
+                    <option value="voiture">Voiture</option>
+                    <option value="bus">Bus</option>
+                    <option value="train">À Pieds</option>
+                    <option value="autre">Vélo</option>
+                </select><br><br>
+                </fieldset><br>
+
+                <fieldset>
+                    <legend>Inscription à la formation</legend>
+
+                <label for="mamotivation">Ma motivation:</label><br>
+                <textarea name="mamotivation" id="mamotivation" rows="5" cols="30">
+                </textarea><br><br>
+        
+                <label for="clauses">"J'ai bien lu les clauses que je n'ai pas lues"</label>
+                <input required type="checkbox" id="clauses" name="clauses"><br><br>
+                </fieldset><br>
+
+                <input type="submit" value="Envoyer">
+            </form>
+        </main>
+
+        <footer >
+            <hr>
+                <span class="cv"><p>&copy; 2025 Paul Manoha. Tous droits réservés.</p></span>
+       </footer>
+</body>
+</html>

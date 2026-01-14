@@ -1,0 +1,279 @@
+footer {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background: rgb(37, 74, 111); 
+	z-index: 1000; 
+	box-shadow: 0 -1px 4px rgba(0,0,0,0.06);
+	text-align: center; margin-top: 20px;
+}
+
+header {
+	text-align: center;
+}
+
+.home-button {
+	position: fixed;
+	bottom: 80px; 
+	right: 20px;
+	z-index: 1001; 
+}
+
+
+main {
+	padding-bottom: 80px; 
+}
+
+hr{
+	text-align: center;
+	margin-top: 20px;
+}
+
+/* Tableau avec les lignes et colonnes */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 12px 0;
+}
+
+table th,
+table td {
+	border: 1px solid rgba(255,255,255,0.15);
+	padding: 8px 12px;
+	text-align: left;
+}
+
+table th {
+	background: rgba(255,255,255,0.04);
+	font-weight: 700;
+}
+
+
+
+.ascii {
+	background: none;
+	border: none;
+	color: #fff;
+}
+
+body {
+	background-color: rgb(37, 74, 111);
+	color: #fff;
+	font-family: 'Courier New', Courier, monospace;
+	text-align: center;
+}
+
+
+a{
+	color: white;
+	text-decoration: none;
+}
+
+a:visited {
+	color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+nav {
+	text-align: center; 
+	margin-bottom: 20px;
+}
+
+
+
+/* Responsive (sauf texte ascii)*/
+@media (max-width: 600px) {
+	.btn-row {
+		flex-direction: column;
+		padding: 0 20px; 
+	}
+	.nav-btn {
+		padding: 50px 12px; 
+		font-size: 1rem; 
+	}
+}
+
+
+
+/* Bouton de téléchargement de mon cv*/
+
+.buttonDownload {
+ display: inline-block;
+ position: relative;
+ padding: 10px 25px;
+ background-color: #0f0354;
+ color: white;
+ font-family: sans-serif;
+ text-decoration: none;
+ font-size: 0.9em;
+ text-align: center;
+ text-indent: 15px;
+ border: none;
+}
+
+.buttonDownload:hover {
+ background-color: #000f45;
+ color: white;
+}
+
+.buttonDownload:before, .buttonDownload:after {
+ content: ' ';
+ display: block;
+ position: absolute;
+ left: 15px;
+ top: 52%;
+}
+
+.buttonDownload:before {
+ width: 10px;
+ height: 2px;
+ border-style: solid;
+ border-width: 0 2px 2px;
+}
+
+.buttonDownload:after {
+ width: 0;
+ height: 0;
+ margin-left: 3px;
+ margin-top: -7px;
+ border-style: solid;
+ border-width: 4px 4px 0 4px;
+ border-color: transparent;
+ border-top-color: inherit;
+ animation: downloadArrow 1s linear infinite;
+ animation-play-state: paused;
+}
+
+.buttonDownload:hover:before {
+ border-color: #bdd3ef;
+}
+
+.buttonDownload:hover:after {
+ border-top-color: #bdd3ef;
+ animation-play-state: running;
+}
+
+@keyframes downloadArrow {
+ 0% {
+  margin-top: -7px;
+  opacity: 1;
+ }
+
+ 0.001% {
+  margin-top: -15px;
+  opacity: 0.4;
+ }
+
+ 50% {
+  opacity: 1;
+ }
+
+ 100% {
+  margin-top: 0;
+  opacity: 0.4;
+ }
+}
+
+/*boutons de navigation menu principal*/
+
+.btn-row {
+	display: flex;
+	gap: 10px; 
+		width: 100%;
+		margin: 0 auto; 
+	padding: 0 100px;
+	box-sizing: border-box;
+
+}
+
+.btn-row a:visited {
+	color: #0863b2;
+}
+
+.nav-btn {
+	flex: 1 1 0; 
+	text-decoration: none;
+	padding: 73px 12px;
+	background: #e9e9e9;
+	color: #123;
+	font-size: 1.1rem;
+	border-radius: 6px;
+	border: 1px solid rgba(0,0,0,0.08);
+	transition: background .15s ease, transform .08s ease;
+	box-sizing: border-box;
+}
+
+.nav-btn:hover {
+	background: #dfefff;
+	transform: translateY(-2px);
+}
+
+
+
+
+.top-link {
+	color: #0863b2;
+	text-decoration: none;
+}
+
+/* bouton github */ 
+
+
+.button {
+	display: flex;
+	width: fit-content; 
+	justify-content: center;
+	align-items: center;
+	padding: 10px 15px;
+	gap: 15px;
+	background-color: #181717;
+	outline: 3px #181717 solid;
+	outline-offset: -3px;
+	border-radius: 5px;
+	border: none;
+	cursor: pointer;
+	transition: 400ms;
+	margin: 18px auto; 
+}
+
+.button .text {
+	color: white;
+	font-weight: 700;
+	font-size: 1em;
+	transition: 400ms;
+}
+
+.button svg path {
+  transition: 400ms;
+}
+
+
+.button svg {
+	display: block;
+}
+
+.button:hover {
+  background-color: transparent;
+}
+
+.button:hover .text {
+  color: #181717;
+}
+
+.button:hover svg path {
+  fill: #181717;
+}
+
+table {
+  margin: 0 auto;
+
+}
+
+
+.cv{
+	font-style: italic;
+}
